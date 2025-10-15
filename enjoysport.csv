@@ -1,0 +1,6 @@
+Shape,Size,Color,Surface,Thickness,TargetConcept
+Circular,Large,Light,Smooth,Thick,Malignant
+Circular,Large,Light,Irregular,Thick,Malignant
+Oval,Large,Dark,Smooth,Thin,Benign
+Oval,Large,Light,Irregular,Thick,Malignant
+Circular,Small,Light,Smooth,Thick,Benign
